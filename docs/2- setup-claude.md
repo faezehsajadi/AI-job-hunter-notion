@@ -25,10 +25,10 @@ This guide shows how to set up the **Claude Project + Skill** for this workflow 
 
 3) **Create the Skill**
    - Skill name: `job-hunter-infosec` (or any name)
-   - Paste the full skill text from: `prompts/job-search-skill.md`
+   - Paste the full skill text from: [job-search prompt](../prompts/4-%20job-search-skill.md)
 
 4) **Set the placeholders**
-   In `prompts/job-search-skill.md`, replace:
+   In [job-search prompt](../prompts/4-%20job-search-skill.md), replace:
    - `<<YOUR_RESUME_PAGE_URL>>`
    - `<<YOUR_JOB_MATCHES_DATABASE_URL>>`
 
