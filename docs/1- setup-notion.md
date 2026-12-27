@@ -51,7 +51,7 @@ Pick one:
 - **Daily sweep task (scheduled)**  
   Create a scheduled automation in Tasks to generate a recurring `Daily Remote Job Sweep` task.
 
-See: `docs/automation-daily-remote-job-sweep.md`
+See: [automation guide](6-%20automation-daily-remote-job-sweep.md)
 
 ---
 
@@ -69,7 +69,7 @@ You will need:
 - Your duplicated **Resume page URL**
 - Your duplicated **Job Matches database URL**
 
-Paste them into `prompts/job-search-skill.md`:
+Paste them into [job-search prompt](../prompts/4-%20job-search-skill.md):
 - `<<YOUR_RESUME_PAGE_URL>>`
 - `<<YOUR_JOB_MATCHES_DATABASE_URL>>`
 
