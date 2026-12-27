@@ -1,196 +1,160 @@
-\# Notion Schema (Public Template)
-
-
+# Notion Schema (Public Template)
 
 This document defines the required Notion structure for the AI Job Hunter workflow.
 
 Do not include personal data in public copies.
 
+---
 
+## 1) Resume Page (Reference Text)
 
-\---
-
-
-
-\## 1) Resume Page (Reference Text)
-
-Type: \*\*Page\*\*
-
-
+Type: **Page**
 
 Purpose: The skill reads this page and uses it as the reference text for scoring job matches.
 
-
-
 Recommended sections:
 
-\- Professional Summary
+- Professional Summary
 
-\- Experience
+- Experience
 
-\- Core Skills (tools, protocols, languages)
+- Core Skills (tools, protocols, languages)
 
-\- Education
+- Education
 
-\- Certifications
+- Certifications
 
-\- Languages
+- Languages
 
-\- Links
+- Links
 
+---
 
+## 2) Database: Job Matches — Daily
 
-\---
-
-
-
-\## 2) Database: Job Matches — Daily
-
-Type: \*\*Database\*\*
-
-
+Type: **Database**
 
 Purpose: System of record for job matches written by the skill.
 
+### Required properties (names must match exactly)
 
+- **Title** — Title
 
-\### Required properties (names must match exactly)
+- **Company** — Text
 
-\- \*\*Title\*\* — Title
+- **Category** — Select  
 
-\- \*\*Company\*\* — Text
+  Options (must match exactly):
 
-\- \*\*Category\*\* — Select  
+  - InfoSec
 
-&#x20; Options (must match exactly):
+  - Cybersecurity
 
-&#x20; - InfoSec
+  - Cryptography
 
-&#x20; - Cybersecurity
+  - Post-Quantum
 
-&#x20; - Cryptography
+  - Smart Contract Dev
 
-&#x20; - Post-Quantum
+  - Smart Contract Audit
 
-&#x20; - Smart Contract Dev
+- **Score** — Number (0–100)
 
-&#x20; - Smart Contract Audit
+- **Link** — URL
 
-\- \*\*Score\*\* — Number (0–100)
+- **Source** — Select  
 
-\- \*\*Link\*\* — URL
+  Options (must match exactly):
 
-\- \*\*Source\*\* — Select  
+  - LinkedIn
 
-&#x20; Options (must match exactly):
+  - Indeed
 
-&#x20; - LinkedIn
+  - ZipRecruiter
 
-&#x20; - Indeed
+  - Gmail Alert
 
-&#x20; - ZipRecruiter
+- **Match Notes** — Text
 
-&#x20; - Gmail Alert
+- **Date Found** — Date
 
-\- \*\*Match Notes\*\* — Text
+- **Status** — Select  
 
-\- \*\*Date Found\*\* — Date
+  Options (must match exactly):
 
-\- \*\*Status\*\* — Select  
+  - New
 
-&#x20; Options (must match exactly):
+  - Applied
 
-&#x20; - New
+  - Interviewing
 
-&#x20; - Applied
+  - Offer
 
-&#x20; - Interviewing
+  - Rejected
 
-&#x20; - Offer
+### Suggested views (optional)
 
-&#x20; - Rejected
+- **New** (filter: Status = New)
 
+- **Applied** (filter: Status = Applied)
 
+- **Interviewing** (filter: Status = Interviewing)
 
-\### Suggested views (optional)
+- **By Category** (group by: Category)
 
-\- \*\*New\*\* (filter: Status = New)
+---
 
-\- \*\*Applied\*\* (filter: Status = Applied)
+## 3) Database: Tasks (Follow-ups) — optional
 
-\- \*\*Interviewing\*\* (filter: Status = Interviewing)
-
-\- \*\*By Category\*\* (group by: Category)
-
-
-
-\---
-
-
-
-\## 3) Database: Tasks (Follow-ups) — optional
-
-Type: \*\*Database\*\*
-
-
+Type: **Database**
 
 Purpose: Track follow-up actions and reminders after you apply.
 
+### Recommended properties
 
+- **Task** — Title
 
-\### Recommended properties
+- **Status** — Status (To do / Doing / Done)
 
-\- \*\*Task\*\* — Title
+- **Due** — Date
 
-\- \*\*Status\*\* — Status (To do / Doing / Done)
+- **Next action** — Text
 
-\- \*\*Due\*\* — Date
+- Optional prioritization fields (example set):
 
-\- \*\*Next action\*\* — Text
+  - Area (Select)
 
-\- Optional prioritization fields (example set):
+  - Type (Select)
 
-&#x20; - Area (Select)
+  - Impact (Select)
 
-&#x20; - Type (Select)
+  - Urgency (Select)
 
-&#x20; - Impact (Select)
+  - Effort (Select)
 
-&#x20; - Urgency (Select)
+  - Stuck? (Checkbox)
 
-&#x20; - Effort (Select)
+  - Unblock note (Text)
 
-&#x20; - Stuck? (Checkbox)
+  - Needs reminder? (Checkbox)
 
-&#x20; - Unblock note (Text)
+### Suggested views (optional)
 
-&#x20; - Needs reminder? (Checkbox)
+- Next actions
 
+- Calendar
 
+- All tasks
 
-\### Suggested views (optional)
+---
 
-\- Next actions
-
-\- Calendar
-
-\- All tasks
-
-
-
-\---
-
-
-
-\## 4) Relations (optional but recommended)
+## 4) Relations (optional but recommended)
 
 If you want a clean pipeline, add a relation between the two databases:
 
-\- In \*\*Job Matches — Daily\*\*: a relation property like `Related Tasks` → Tasks
+- In **Job Matches — Daily**: a relation property like `Related Tasks` → Tasks
 
-\- In \*\*Tasks\*\*: a relation property like `Job Matches` → Job Matches — Daily
-
-
+- In **Tasks**: a relation property like `Job Matches` → Job Matches — Daily
 
 This helps you avoid duplicates and keeps follow-ups connected to the original posting.
 
