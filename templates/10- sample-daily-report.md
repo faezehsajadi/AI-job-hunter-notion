@@ -1,156 +1,126 @@
-\# Sample Daily Report (Format Only)
-
-
+# Sample Daily Report (Format Only)
 
 Use this as the output format for the daily run. Replace placeholders with real data.
 
 No personal or real company information is included here.
 
+---
 
+## Daily Job Hunter Report — YYYY-MM-DD
 
-\---
+### Summary
 
+- Total postings found: <<N_TOTAL>>
 
+- High matches (score ≥ <<THRESHOLD>>): <<N_HIGH>>
 
-\## Daily Job Hunter Report — YYYY-MM-DD
+- Added to Notion: <<N_ADDED>>
 
+- Skipped as duplicates: <<N_DUPLICATES>>
 
+---
 
-\### Summary
-
-\- Total postings found: <<N\_TOTAL>>
-
-\- High matches (score ≥ <<THRESHOLD>>): <<N\_HIGH>>
-
-\- Added to Notion: <<N\_ADDED>>
-
-\- Skipped as duplicates: <<N\_DUPLICATES>>
-
-
-
-\---
-
-
-
-\## High Matches (score ≥ <<THRESHOLD>>)
+## High Matches (score ≥ <<THRESHOLD>>)
 
 Group by category.
 
+### InfoSec
 
+- **Title:** <<JOB_TITLE>>
 
-\### InfoSec
+  - **Company:** <<COMPANY>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+  - **Score:** <<SCORE>>
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
+  - **Source:** <<SOURCE>>
 
-&#x20; - \*\*Score:\*\* <<SCORE>>
+  - **Link:** <<URL>>
 
-&#x20; - \*\*Source:\*\* <<SOURCE>>
+  - **Match Notes:** <<1–2 sentences explaining strongest alignment + any key gaps>>
 
-&#x20; - \*\*Link:\*\* <<URL>>
+### Cybersecurity
 
-&#x20; - \*\*Match Notes:\*\* <<1–2 sentences explaining strongest alignment + any key gaps>>
+- **Title:** <<JOB_TITLE>>
 
+  - **Company:** <<COMPANY>>
 
+  - **Score:** <<SCORE>>
 
-\### Cybersecurity
+  - **Source:** <<SOURCE>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+  - **Link:** <<URL>>
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
+  - **Match Notes:** <<...>>
 
-&#x20; - \*\*Score:\*\* <<SCORE>>
+### Cryptography
 
-&#x20; - \*\*Source:\*\* <<SOURCE>>
+- **Title:** <<JOB_TITLE>>
 
-&#x20; - \*\*Link:\*\* <<URL>>
+  - **Company:** <<COMPANY>>
 
-&#x20; - \*\*Match Notes:\*\* <<...>>
+  - **Score:** <<SCORE>>
 
+  - **Source:** <<SOURCE>>
 
+  - **Link:** <<URL>>
 
-\### Cryptography
+  - **Match Notes:** <<...>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+### Post-Quantum
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
+- **Title:** <<JOB_TITLE>>
 
-&#x20; - \*\*Score:\*\* <<SCORE>>
+  - **Company:** <<COMPANY>>
 
-&#x20; - \*\*Source:\*\* <<SOURCE>>
+  - **Score:** <<SCORE>>
 
-&#x20; - \*\*Link:\*\* <<URL>>
+  - **Source:** <<SOURCE>>
 
-&#x20; - \*\*Match Notes:\*\* <<...>>
+  - **Link:** <<URL>>
 
+  - **Match Notes:** <<...>>
 
+### Smart Contract Dev
 
-\### Post-Quantum
+- **Title:** <<JOB_TITLE>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+  - **Company:** <<COMPANY>>
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
+  - **Score:** <<SCORE>>
 
-&#x20; - \*\*Score:\*\* <<SCORE>>
+  - **Source:** <<SOURCE>>
 
-&#x20; - \*\*Source:\*\* <<SOURCE>>
+  - **Link:** <<URL>>
 
-&#x20; - \*\*Link:\*\* <<URL>>
+  - **Match Notes:** <<...>>
 
-&#x20; - \*\*Match Notes:\*\* <<...>>
+### Smart Contract Audit
 
+- **Title:** <<JOB_TITLE>>
 
+  - **Company:** <<COMPANY>>
 
-\### Smart Contract Dev
+  - **Score:** <<SCORE>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+  - **Source:** <<SOURCE>>
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
+  - **Link:** <<URL>>
 
-&#x20; - \*\*Score:\*\* <<SCORE>>
+  - **Match Notes:** <<...>>
 
-&#x20; - \*\*Source:\*\* <<SOURCE>>
+---
 
-&#x20; - \*\*Link:\*\* <<URL>>
+## Notes / Next Steps (optional)
 
-&#x20; - \*\*Match Notes:\*\* <<...>>
+- Top 3 by score:
 
+  1) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
 
+  2) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
 
-\### Smart Contract Audit
+  3) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
 
-\- \*\*Title:\*\* <<JOB\_TITLE>>
+- Suggested next action:
 
-&#x20; - \*\*Company:\*\* <<COMPANY>>
-
-&#x20; - \*\*Score:\*\* <<SCORE>>
-
-&#x20; - \*\*Source:\*\* <<SOURCE>>
-
-&#x20; - \*\*Link:\*\* <<URL>>
-
-&#x20; - \*\*Match Notes:\*\* <<...>>
-
-
-
-\---
-
-
-
-\## Notes / Next Steps (optional)
-
-\- Top 3 by score:
-
-&#x20; 1) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
-
-&#x20; 2) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
-
-&#x20; 3) <<TITLE>> — <<COMPANY>> (<<SCORE>>) — <<URL>>
-
-
-
-\- Suggested next action:
-
-&#x20; - <<ONE concrete follow-up step>>
+  - <<ONE concrete follow-up step>>
 
